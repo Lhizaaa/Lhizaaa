@@ -10,7 +10,7 @@
 <!-- ====================== HEADER ====================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6d28d9,50:8b5cf6,100:06b6d4&text=Luqman%20Hakim%20Ar-Razi&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=Frontend%20Web%20Developer%20%C2%B7%20Game%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6d28d9,50:8b5cf6,100:06b6d4&text=Luqman%20Hakim%20Ar-Razi&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=UI%20Design%20%C2%B7%20Frontend%20Web%20Developer%20%C2%B7%20Game%20Programmer&descAlignY=58&descSize=18&animation=fadeIn" alt="header"/>
 
 <!-- Typing animation -->
 <a href="https://github.com/Lhizaaa">
@@ -35,9 +35,9 @@
 const lhizaa = {
   name:        "Luqman Hakim Ar-Razi",
   alias:       "Lhizaa | Lharaz | Lukhaz",
-  role:        ["Frontend Web Developer", "Game Developer"],
+  role:        ["UI Design", "Frontend Web Developer", "Game Programmer"],
   location:    "Indonesia 🇮🇩",
-  learning:    ["Game Design", "Interactive Animation", "Clean Frontend Architecture"],
+  learning:    ["UI Design", "Interactive Animation", "Clean Frontend Architecture"],
   caption:     "(JMK 48) Jenius Mandiri Kreatif 48"
 };
 ```
