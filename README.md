@@ -34,7 +34,7 @@
 ```typescript
 const lhizaa = {
   name:        "Luqman Hakim Ar-Razi",
-  alias:       "Lhizaa",
+  alias:       "Lhizaa | Lharaz | Lukhaz",
   role:        ["Frontend Web Developer", "Game Developer"],
   location:    "Indonesia 🇮🇩",
   learning:    ["Game Design", "Interactive Animation", "Clean Frontend Architecture"],
